@@ -1,4 +1,4 @@
-# Expression Atlas Anatomogram
+# Expression Atlas Anatomogram: Technical Considerations
 
 ## Design
 
